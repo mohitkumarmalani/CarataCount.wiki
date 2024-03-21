@@ -1,4 +1,4 @@
-# Welcome to the CarataCount wiki!
+## Welcome to the CarataCount wiki!
 
 In our project, we used GitHub as the major version control platform. The following are the top three reasons that GitHub was chosen above alternative version control platforms:
 
